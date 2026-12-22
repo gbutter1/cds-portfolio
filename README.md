@@ -78,11 +78,4 @@ python pipeline/run_evidence.py dev
 
 ## About the data
 
-No client, student or patient data appears anywhere in this repository.
-Datasets are generated from a fixed random seed with realistic structure,
-seasonality and error patterns so the engineering can be shown in full.
-One exception is the CDC flu comparison in the Diagnosis & Flu Explorer, which
-uses real, public CDC ILINet surveillance data for Georgia (state-level
-weekly totals, no individual records).
-The other is the Leaderboard Audit, which uses public Polymarket leaderboard
-data (public usernames and wallet addresses), refreshed on the 1st of each month.
+No client, student or patient data appears anywhere in this repository. Two projects use real public data. The Diagnosis & Flu Explorer compares against CDC ILINet flu surveillance data for Georgia (state-level weekly totals, no individual records). The Leaderboard Audit uses Polymarket's public leaderboard and account data (public usernames and wallet addresses), refreshed on the 1st of each month and not validated by Creative Data Solutions. All other datasets are generated from a fixed random seed with realistic structure, seasonality and error patterns, so the engineering can be shown in full.
