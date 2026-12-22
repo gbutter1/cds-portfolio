@@ -1,6 +1,7 @@
 # Runs the full pipeline and publishes the Evidence site to GitHub Pages.
 #
-#   generate (+ fetch CDC flu data) -> load raw -> dbt build (seeds, models, tests)
+#   (1st of the month: save a Polymarket leaderboard snapshot) -> build the leaderboard audit page
+#   -> generate (+ fetch CDC flu data) -> load raw -> dbt build (seeds, models, tests)
 #   -> export app data + weekly reports -> evidence build -> deploy
 #
 # A failing dbt test stops the run before anything is published.
@@ -17,10 +18,16 @@ on:
     branches: [main]
   schedule:
     - cron: "17 9 * * 1"   # Mondays 09:17 UTC (~5:17am Eastern): keeps the Neon project warm and the site fresh
+    - cron: "41 10 1 * *"  # 1st of each month 10:41 UTC (~5:41am Eastern): saves a new Polymarket leaderboard snapshot
   workflow_dispatch:        # "Run workflow" button in the Actions tab
+    inputs:
+      refresh_leaderboard:
+        description: "Also save a new Polymarket leaderboard snapshot"
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
+  contents: write   # lets the monthly run save its leaderboard snapshot to the repository
   pages: write
   id-token: write
 
@@ -49,6 +56,25 @@ jobs:
 
       - name: Install Python dependencies
         run: pip install -r requirements.txt
+
+      - name: Fetch the monthly leaderboard snapshot (Polymarket)
+        id: leaderboard
+        if: github.event.schedule == '41 10 1 * *' || inputs.refresh_leaderboard
+        run: |
+          python projects/leaderboard_audit/fetch.py
+          echo "fetched=true" >> "$GITHUB_OUTPUT"
+
+      - name: Build the leaderboard audit page (runs its checks first)
+        run: python projects/leaderboard_audit/build.py
+
+      - name: Save the new snapshot to the repository
+        if: steps.leaderboard.outputs.fetched == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/leaderboard_audit/data/snapshots
+          git diff --cached --quiet || git commit -m "Leaderboard audit: monthly snapshot $(date -u +%F)"
+          git push
 
       - name: Generate source extracts
         run: |
