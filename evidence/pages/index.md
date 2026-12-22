@@ -72,6 +72,17 @@ system where the fix belongs and the next step. 26 weeks, ~435,000 records.
 <LinkButton url="/reports/retail-reconciliation/index.html">Open the latest weekly report →</LinkButton>
 <LinkButton url="/retail-reconciliation/how-it-works">How it was built</LinkButton>
 
+### Leaderboard Audit (interactive case study)
+
+Real public data this time: a ranking of the 200 most profitable accounts on
+a trading site, checked against each account's own history. The ranking
+reported $121.5 million; only $40.1 million held up. An interactive chart
+shows which numbers to trust, 60 accounts that behave like bots get a closer
+look, and a deeper check adds up 1.9 million position records
+behind the all-time ranking.
+
+<LinkButton url="/apps/leaderboard-audit/index.html">Open the Leaderboard Audit →</LinkButton>
+
 *More projects are added to this same repository as they are completed.*
 
 ## The stack
@@ -92,7 +103,8 @@ union all select 'GitHub Actions', 'Orchestration', 'Runs the whole pipeline on 
 
 <Details title="About the data in this portfolio">
 
-No client or student data appears anywhere in this portfolio. Datasets are
+No client or student data appears anywhere in this portfolio. Apart from public
+CDC flu data and the public leaderboard snapshot, datasets are
 generated from a fixed random seed with realistic structure, seasonality and
 error patterns, so the engineering can be shown in full without exposing
 anyone's records. Where a project is modeled on real engagement work, the

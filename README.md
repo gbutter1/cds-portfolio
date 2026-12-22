@@ -15,6 +15,7 @@ live in this repository.
 | [K-12 Daily Attendance & Chronic Absenteeism](projects/education_attendance/) | Education | Messy daily-attendance extract → validated student/school/month models → attendance and chronic-absenteeism dashboards, with a data-quality report of every rejected row |
 | [Diagnosis & Flu Explorer](projects/healthcare_diagnosis/) ([open the app](https://gbutter1.github.io/cds-portfolio/apps/diagnosis-explorer/)) | Healthcare | Interactive app: pick a facility, month and age group to see its top diagnosis codes and flu-season trend, compared with real CDC flu surveillance data for Georgia |
 | [Store-to-Bank Reconciliation](projects/retail_reconciliation/) ([open the report](https://gbutter1.github.io/cds-portfolio/reports/retail-reconciliation/)) | Retail / Finance | Data integration: six systems for a three-department retailer (retail, café, auto center) reconciled into a printable weekly exceptions report |
+| [Leaderboard Audit](projects/leaderboard_audit/) ([open the case study](https://gbutter1.github.io/cds-portfolio/apps/leaderboard-audit/)) | Finance / Data audit | Real public data: a ranking of 200 accounts checked against each account's own records, with a verdict on which numbers to trust |
 
 More projects are added here as they are completed. Each follows the same shape.
 
@@ -80,6 +81,8 @@ python pipeline/run_evidence.py dev
 No client, student or patient data appears anywhere in this repository.
 Datasets are generated from a fixed random seed with realistic structure,
 seasonality and error patterns so the engineering can be shown in full.
-The one exception is the CDC flu comparison in the Diagnosis & Flu Explorer, which
+One exception is the CDC flu comparison in the Diagnosis & Flu Explorer, which
 uses real, public CDC ILINet surveillance data for Georgia (state-level
 weekly totals, no individual records).
+The other is the Leaderboard Audit, which uses public Polymarket leaderboard
+data (public usernames and wallet addresses), refreshed on the 1st of each month.
