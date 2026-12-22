@@ -39,7 +39,7 @@ Rebates and rewards are excluded.
 
 - **Monthly:** reconciles when history is within 25% of the reported figure.
 - **All-time:** reconciles when both sources are within 10%.
-- Every account gets one result, which maps to Trust, Question or Don't trust.
+- Every account gets one result, which maps to Trust, Questionable or Don't trust.
   The verdict is about the number, not the person. The rules are in `classify()`.
 
 ## Run it

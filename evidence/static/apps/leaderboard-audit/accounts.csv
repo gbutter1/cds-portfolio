@@ -20,7 +20,7 @@
 19,0x217d…1851,0x217d1e586fc68b4543753caf4cb84008a47f1851,1000676,-638,334544,5-minute Bitcoin,Don't trust,"Bot-like group, almost no profit on record"
 20,0x3798…9fb1,0x3798bde457978af9aaf95a52de99853fafef9fb1,995239,3064,315683,5-minute Bitcoin,Don't trust,"Bot-like group, almost no profit on record"
 21,0x61d7…5e00,0x61d77b3ccfae96843d8463501267a6d038955e00,992863,1849,307256,5-minute Bitcoin,Don't trust,"Bot-like group, almost no profit on record"
-22,cigarettes,0xd218e474776403a330142299f7796e8ba32eb5c9,989860,254363,22649826,Sports,Question,Records support only part of it
+22,cigarettes,0xd218e474776403a330142299f7796e8ba32eb5c9,989860,254363,22649826,Sports,Questionable,Records support only part of it
 23,0x797a…0ca0,0x797ad2392ba98534582866b38338f17019710ca0,988361,870,303610,5-minute Bitcoin,Don't trust,"Bot-like group, almost no profit on record"
 24,0x4a74…0e24,0x4a742a5858aee9ad5bf704066fe8314c36ca0e24,987250,1021,292139,5-minute Bitcoin,Don't trust,"Bot-like group, almost no profit on record"
 25,0x1f4c…acc4,0x1f4ce554d7343db49c35e450df2643ca10bfacc4,985017,-1345,303615,5-minute Bitcoin,Don't trust,"Bot-like group, almost no profit on record"
@@ -86,17 +86,17 @@
 85,greater-fools,0x216b0f7fb8cc78d5035ba8d4ee67a1e71d91d8a5,603509,453565,0,No trades this month,Trust,Matches the account's records
 86,roshanMVP2,0xb0c85813a7a4428f1139ff91d3118a92c391fe7f,574782,-20710,4846983,Mixed,Don't trust,Records show no profit
 87,0xbc43…96d3,0xbc43c8bfbc4d77c2fc9011adad38ba43b88996d3,547897,491516,11456100,Sports,Trust,Matches the account's records
-88,Flaznorp,0x821dab0565ebf5b327f51db06223fdcfe01acf16,540381,2388829,325029168,Sports,Question,Records show more than reported
+88,Flaznorp,0x821dab0565ebf5b327f51db06223fdcfe01acf16,540381,2388829,325029168,Sports,Questionable,Records show more than reported
 89,kaxel78,0xc1b5f266564e6d4907cf84bdf5a8f91621ef5d85,533467,9507,1699329,Mixed,Don't trust,Records support less than 25%
 90,sinasinner,0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3,516795,536141,11289222,Sports,Trust,Matches the account's records
 91,balthazar,0x5a218c7ad04135830a45c41aaed7294df7809318,515669,24141,6977652,Mixed,Don't trust,Records support less than 25%
 92,ndb1,0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227,513987,552013,4944099,Sports,Trust,Matches the account's records
-93,LightParadox,0x051adea0d16c85df8a8a9c7e400e0655905d1db9,500377,321694,24781682,Sports,Question,Records support only part of it
+93,LightParadox,0x051adea0d16c85df8a8a9c7e400e0655905d1db9,500377,321694,24781682,Sports,Questionable,Records support only part of it
 94,CUTJALENHURTS,0xf68a281980f8c13828e84e147e3822381d6e5b1b,496388,431788,30482172,Sports,Trust,Matches the account's records
 95,0xd3a0…f136,0xd3a0b4e941b557d33a8efd5a51c581e7c79cf136,486966,484356,3220962,Sports,Trust,Matches the account's records
-96,0x4924…3782,0x492442eab586f242b53bda933fd5de859c8a3782,459763,229634,11099710,Sports,Question,Records support only part of it
+96,0x4924…3782,0x492442eab586f242b53bda933fd5de859c8a3782,459763,229634,11099710,Sports,Questionable,Records support only part of it
 97,cosmicxbt,0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b,459450,439814,6693722,Sports,Trust,Matches the account's records
-98,Limousin,0x32bb3f0f842da76d3c3bba7d6d76376334733c1a,450578,266600,24461084,Sports,Question,Records support only part of it
+98,Limousin,0x32bb3f0f842da76d3c3bba7d6d76376334733c1a,450578,266600,24461084,Sports,Questionable,Records support only part of it
 99,0x62d5…3d4f,0x62d56a93516db0181f7cdea919191ec07fa43d4f,448612,-38532,0,No trades this month,Don't trust,Records show no profit
 100,VirIntrepidus,0x45185b026c729f2caf1b01f6230db5d22e81db24,448457,475745,7732836,Sports,Trust,Matches the account's records
 101,COMEONDUDE,0x054964a95e2cb3fc2105a62a1edf3da44979c052,433182,433153,1153214,Sports,Trust,Matches the account's records
@@ -108,9 +108,9 @@
 107,9969639,0x12bb1f6b17ea7d173b7605944c217ab7e11919c5,376682,21314,8537973,Esports,Don't trust,Records support less than 25%
 108,Tokor,0xa19cbababc312f9df185e49d7004c249ed1ade6b,371550,367000,4878624,Crypto,Trust,Matches the account's records
 109,gmpm2,0x67542c3219b37fd1610aad290676ff91cdbfe3bc,371503,444097,5989655,Sports,Trust,Matches the account's records
-110,Venusian,0x2559b5bae55fc693e15896e816aae2761d8eb2e3,367002,227696,24578263,Sports,Question,Records support only part of it
-111,aaaa298,0x4ebc2722adc772bde8680792d0a6fdf15499a33d,357564,259647,16522195,Esports,Question,Records support only part of it
-112,MadridTime,0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86,353848,187031,23761489,Sports,Question,Records support only part of it
+110,Venusian,0x2559b5bae55fc693e15896e816aae2761d8eb2e3,367002,227696,24578263,Sports,Questionable,Records support only part of it
+111,aaaa298,0x4ebc2722adc772bde8680792d0a6fdf15499a33d,357564,259647,16522195,Esports,Questionable,Records support only part of it
+112,MadridTime,0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86,353848,187031,23761489,Sports,Questionable,Records support only part of it
 113,crazyoddslover,0x49f268b2bf6a036aecc080958cf7b1af5759506a,342193,279893,4093756,Sports,Trust,Matches the account's records
 114,0xd32c…a4c2,0xd32ce89f16509d3c8f8b5e9750305a5b2bc2a4c2,319630,22428,1019084,Economy and interest rates,Don't trust,Records support less than 25%
 115,iii252,0xed446954680979932092e970b443e6ae61e34f76,317344,351170,27918186,Esports,Trust,Matches the account's records
@@ -149,7 +149,7 @@
 148,CosmicCedar,0xdacf9f8d0341fa3770fae5c7ccd9dcfed23e3c74,206176,1622,291038,Mixed,Don't trust,Records support less than 25%
 149,haveagoodday,0xae2a545c068389c5aab3466cecef33259e55384d,205679,-3681,688637,Mixed,Don't trust,Records show no profit
 150,8m1,0x87a71804212f1ebbecaa486f269e961c4d408cea,205456,-650,55185,Sports,Don't trust,Records show no profit
-151,0xd9e0…05f2,0xd9e0aaca471f489be338fd0f91a26e8669a805f2,202296,107099,55541486,Sports,Question,Records support only part of it
+151,0xd9e0…05f2,0xd9e0aaca471f489be338fd0f91a26e8669a805f2,202296,107099,55541486,Sports,Questionable,Records support only part of it
 152,Wyking,0xc3f8c1d0d76592e8eb5eef544a371786f9ee60d6,201941,193425,1480885,Esports,Trust,Matches the account's records
 153,yummyosprey8472,0x3c98f5c4398a64fb6fa7555d545f539127de1201,189918,186412,1278599,Sports,Trust,Matches the account's records
 154,LlamaLoco0000,0x93fb8127a1b21a112b11af936361225df0563e4a,189548,193267,2484901,Mixed,Trust,Matches the account's records
@@ -159,22 +159,22 @@
 158,primm,0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029,183758,154302,18593975,Sports,Trust,Matches the account's records
 159,0x027e…c97f,0x027e587a1086809d1a00f22216bef6a808f1c97f,183160,183659,136619,Crypto,Trust,Matches the account's records
 160,forecastication4,0x885ffdf360e5b0b6e6acb963fb3f8ba2344c8ed9,182898,178788,2672989,Sports,Trust,Matches the account's records
-161,Crevanor,0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705,181426,133065,7071751,Sports,Question,Records support only part of it
+161,Crevanor,0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705,181426,133065,7071751,Sports,Questionable,Records support only part of it
 162,kovolsky,0x2e4136fcb9692ff74a519008f4d489201ed683cc,177361,7879,109840,Politics,Don't trust,Records support less than 25%
 163,smallreceipt,0x942e79166821f3f4e67872e44f1672fcccd2be27,176989,-4867,612530,Mixed,Don't trust,Records show no profit
 164,nimble-mellow-comet,0x3e03eaee9fa9d188e2a15e8bfd9c34b95e44b571,172652,171433,630014,Mixed,Trust,Matches the account's records
 165,Pwaddler,0x1d1ade627d0bb0205758580b20d808573e720df6,171307,191657,2557352,Sports,Trust,Matches the account's records
 166,shark142,0x2759769cd371bee44ec5bfc5e72c7f1f092b2b38,170668,132857,2073716,Sports,Trust,Matches the account's records
 167,justwins,0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc,168553,152390,7313338,Sports,Trust,Matches the account's records
-168,Amber-Socket,0x9501d31fe1e093485621f6fe11826d7312ac1840,167584,237635,3889142,Sports,Question,Records show more than reported
+168,Amber-Socket,0x9501d31fe1e093485621f6fe11826d7312ac1840,167584,237635,3889142,Sports,Questionable,Records show more than reported
 169,purplegatto,0x032eb1bc893940263ad0b01889f262fc232f2a9e,165652,140572,3689557,Sports,Trust,Matches the account's records
-170,0xc9bf…81c0,0xc9bfc7986767173b4f1c3fc9b2c6b255fc7381c0,163070,57742,10255432,Esports,Question,Records support only part of it
+170,0xc9bf…81c0,0xc9bfc7986767173b4f1c3fc9b2c6b255fc7381c0,163070,57742,10255432,Esports,Questionable,Records support only part of it
 171,ic4cream,0x27f738fe203827445690339104aae35b20bc44b0,158662,142390,1551271,Sports,Trust,Matches the account's records
 172,CyberScore.live,0x3413c803c3a6efc8d963afbce2dcee48d3738ff2,158330,166103,6909132,Esports,Trust,Matches the account's records
 173,streajjkti888,0xa3358ec2bd77abb2287f8d0db21597fa98cd7624,156817,130545,2341871,Sports,Trust,Matches the account's records
 174,jup11,0xef2a8c7c03ab8aba3e1fc6904aa6e67e079c25c5,153133,152951,1567836,Esports,Trust,Matches the account's records
 175,0xf705…3ca7,0xf705fa045201391d9632b7f3cde06a5e24453ca7,152574,138003,8656774,Crypto,Trust,Matches the account's records
-176,soonand,0xb4d250f58c26840e09723a83ce9c8149aa32ce99,147980,212507,9229151,Sports,Question,Records show more than reported
+176,soonand,0xb4d250f58c26840e09723a83ce9c8149aa32ce99,147980,212507,9229151,Sports,Questionable,Records show more than reported
 177,bomber,0xd776f0a066fd3014ecfac89cfd414440982bffeb,147195,147180,947818,Sports,Trust,Matches the account's records
 178,WarriorPooh,0x853c37a959a5791b849e3f3225c7f5963746bd03,146620,143718,1118141,Mixed,Trust,Matches the account's records
 179,elmcap2,0xed107a85a4585a381e48c7f7ca4144909e7dd2e5,145351,145089,8698085,Mixed,Trust,Matches the account's records
@@ -183,7 +183,7 @@
 182,ljhggk,0xdf8616e18da2ad636713f4bf4367794e810606bb,143301,142899,218826,Mixed,Trust,Matches the account's records
 183,110thst,0x1eeaf77002cf1eef5305abae702ddc3ccc86db08,143173,132135,1080855,Esports,Trust,Matches the account's records
 184,bigbigrocket1,0xe47c09fc713a466b73f8776c26008c4fe38ce31a,140704,135333,782025,Esports,Trust,Matches the account's records
-185,Multicoloured-Serf,0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826,139298,100206,51298380,Sports,Question,Records support only part of it
+185,Multicoloured-Serf,0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826,139298,100206,51298380,Sports,Questionable,Records support only part of it
 186,Kyn008,0xd29312e2446a746bbd94408e1c475f1ec6d7d683,138740,138767,5597279,Sports,Trust,Matches the account's records
 187,totoro3miyazaki,0x0f6f76ced62a911bccef92f50faaff143854d977,137768,-400257,6560664,Sports,Don't trust,Records show no profit
 188,LuckyLoo,0x52d93dcf81444f793dda7fedc370f7a35101fb1a,135598,133029,7913448,Sports,Trust,Matches the account's records
@@ -194,7 +194,7 @@
 193,S-Works,0xee00ba338c59557141789b127927a55f5cc5cea1,130660,152092,7513476,Esports,Trust,Matches the account's records
 194,MakeMoney365,0xef611b9fd43cb9cc3e9aeed5cb66a10ca7d32ee6,127971,-1020,145347,Mixed,Don't trust,Records show no profit
 195,acorp,0x99e42eb9038705165b22f821e27659c1dc41e4c4,126941,124924,1899168,Sports,Trust,Matches the account's records
-196,Sisyphus-,0xf3ce7f04dde4f8c5aed19a20e5ecd8520e5ca57a,126441,54659,7240089,Esports,Question,Records support only part of it
+196,Sisyphus-,0xf3ce7f04dde4f8c5aed19a20e5ecd8520e5ca57a,126441,54659,7240089,Esports,Questionable,Records support only part of it
 197,lightotunnel35,0xeecca68c6ba447d104fe8945aa143344dd858392,126092,102043,2566334,Sports,Trust,Matches the account's records
 198,45hfgh56uj5j7o,0x549840cf3dc15cea65c1296264f361007d7e126f,125829,120300,4710736,Esports,Trust,Matches the account's records
 199,karas555,0x274af4ac4cf5e25e70e3bcdb45c8a77e092ebe70,125364,117020,1216753,Esports,Trust,Matches the account's records

@@ -22,8 +22,8 @@ HISTORY = 3  # the latest month plus the two before it
 # result: (verdict on the number, reason shown to readers)
 RESULTS = {
     "ok": ("Trust", "Matches the account's records"),
-    "partial": ("Question", "Records support only part of it"),
-    "over": ("Question", "Records show more than reported"),
+    "partial": ("Questionable", "Records support only part of it"),
+    "over": ("Questionable", "Records show more than reported"),
     "bot": ("Don't trust", "Bot-like group, almost no profit on record"),
     "none": ("Don't trust", "Records show no profit"),
     "under25": ("Don't trust", "Records support less than 25%"),
@@ -76,9 +76,11 @@ def main():
     history = []
     for d, rows in snaps[-HISTORY:]:
         b = [r for r in rows if r["result"] == "bot"]
-        history.append({"date": d.isoformat(), "n": len(rows), "reported": total(rows, "reported_profit"), "supported": total(rows, "supported_profit"),
-                        "trust": sum(RESULTS[r["result"]][0] == "Trust" for r in rows), "dont": sum(RESULTS[r["result"]][0] == "Don't trust" for r in rows),
-                        "bots": len(b), "botReported": total(b, "reported_profit")})
+        by = {}
+        for v in ("all", "Trust", "Questionable", "Don't trust"):
+            sel = rows if v == "all" else [r for r in rows if RESULTS[r["result"]][0] == v]
+            by[v] = {"n": len(sel), "reported": total(sel, "reported_profit"), "supported": total(sel, "supported_profit"), "bots": sum(r["result"] == "bot" for r in sel)}
+        history.append({"date": d.isoformat(), "by": by})
     for r in alltime:
         r["ok"] = close(r["account_statement_profit"], r["reported_profit"]) and close(r["sum_of_positions"], r["reported_profit"])
 

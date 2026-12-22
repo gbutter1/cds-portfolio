@@ -76,6 +76,9 @@
   .bars div > span { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; margin-bottom: 5px; } .bars b { font-weight: 600; white-space: nowrap; }
   .bars i { display: block; height: 18px; border-radius: 0 4px 4px 0; min-width: 2px; }
   @media (max-width: 860px) { .pairs.three { grid-template-columns: 1fr; } }
+  .tabbar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px; background: var(--bg); padding: 12px 0; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+  .tabbar > span { font-size: 13.5px; font-weight: 600; color: var(--accent-cool); } .tabbar .seg { margin: 0; }
+  body[data-f="Trust"] .only-all, body[data-f="Trust"] .only-bots, body[data-f="Questionable"] .only-all, body[data-f="Questionable"] .only-bots, body[data-f="Don't trust"] .only-all { display: none; }
   .panelhead { display: flex; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap; }
   .panelhead h2 { margin: 0; } .panelhead .seg { margin: 0; }
   .kpis { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 20px 0 24px; }
@@ -113,15 +116,20 @@
   </header>
 
   <main>
+    <div class="tabbar" role="group" aria-label="Show data for">
+      <span>Show</span>
+      <div class="seg">
+        <button aria-pressed="true" data-f="all"></button>
+        <button aria-pressed="false" data-f="Trust"></button>
+        <button aria-pressed="false" data-f="Questionable"></button>
+        <button aria-pressed="false" data-f="Don't trust"></button>
+      </div>
+    </div>
     <div class="panel">
       <div class="panelhead">
-        <h2>Which numbers can you trust?</h2>
-        <div class="seg" role="group" aria-label="Choose which accounts to show">
-          <button aria-pressed="true" data-f="all"></button>
-          <button aria-pressed="false" data-f="Trust"></button>
-          <button aria-pressed="false" data-f="Don't trust"></button>
-        </div>
+        <h2 id="panelTitle">Which numbers can you trust?</h2>
       </div>
+
       <div class="kpis">
         <div><span class="k" id="kN"></span><span class="l">accounts</span></div>
         <div><span class="k" id="kR"></span><span class="l">profit reported</span></div>
@@ -139,31 +147,31 @@
     </section>
 
     <section>
-      <h2>Why the numbers don’t match</h2>
-      <p class="body"><span data-v="bad"></span> of the 200 monthly numbers did not match the account’s own history.</p>
+      <h2 id="whyTitle"></h2>
+      <p class="body" id="whyNote"></p>
       <div class="tablewrap sum"><table id="groups"><thead><tr><th>Verdict</th><th>Why</th><th class="r">Accounts</th><th class="r">Reported</th><th class="r">Supported</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
     </section>
 
-    <section>
+    <section class="only-all">
       <h2>A leaderboard people use to pick winners</h2>
       <p class="body">Polymarket is a site where people trade on real-world outcomes, from elections to ball games. Its leaderboard ranks accounts by profit, so it looks like a ready-made list of the smartest traders to follow.</p>
       <p class="body">The site also publishes each account’s daily history. That let us ask a simple question: does the ranking agree with the records behind it?</p>
     </section>
 
-    <section>
+    <section class="only-bots">
       <h2><span data-v="botn"></span> accounts that behave like bots</h2>
       <p class="body">Starting at rank <span data-v="botfirst"></span>, the ranking fills up with accounts that look almost the same. They have no username, only a wallet address. Each has between <span data-v="mint"></span> and <span data-v="maxt"></span> trades on its profile. In the most recent 500 trades we checked for each one, nearly every trade was the same kind of bet: whether Bitcoin will go up or down in the next five minutes.</p>
       <div class="bars" id="bars" role="img"></div>
       <p class="body" id="botpay"></p>
     </section>
 
-    <section>
+    <section class="only-all">
       <h2>What you can trust: the all-time ranking</h2>
       <p class="body">In a one-time check on December 16, 2026, we gave the top <span data-v="at"></span> accounts on the leaderboard’s All-time view a tougher test. We added up every position each one had ever held, <span data-v="rec"></span> records in all, and compared the total with the ranking and with the account’s own statement. <span data-v="atok"></span> of <span data-v="at"></span> matched both within 10%.</p>
       <p class="body">Two rankings on the same site, and only one of them holds up. You can’t tell which by looking.</p>
     </section>
 
-    <section>
+    <section class="only-all">
       <h2>Three questions to ask about any number</h2>
       <div class="pairs three">
         <div><h3>Is it even possible?</h3><p>Here, profit was larger than the shares traded. In your reports, it might be more people served than people enrolled. <span data-v="ov"></span> accounts failed this quick test, and <span data-v="ovf"></span> of them also failed the full check.</p></div>
@@ -173,13 +181,8 @@
     </section>
 
     <section id="accounts">
-      <h2>Every account in this month’s ranking</h2>
+      <h2 id="accTitle">Every account in this month’s ranking</h2>
       <p class="body">For readers who want the detail. Names link to each account’s public Polymarket profile.</p>
-      <div class="seg" role="group" aria-label="Choose which accounts to list">
-        <button aria-pressed="true" data-f="all"></button>
-        <button aria-pressed="false" data-f="Trust"></button>
-        <button aria-pressed="false" data-f="Don't trust"></button>
-      </div>
       <div class="tabletop"><span id="count" aria-live="polite"></span><a href="accounts.csv" download>Download the data (CSV)</a></div>
       <div class="scroll" tabindex="0" role="region" aria-label="Accounts"><table id="all"><thead><tr><th>Rank</th><th>Account</th><th>Verdict on the number</th><th class="r">Reported profit</th><th class="r">Supported profit</th><th class="r">Proven</th><th class="r">Shares traded</th><th>Trades mostly</th></tr></thead><tbody></tbody></table></div>
     </section>
@@ -220,7 +223,7 @@ const D = /*DATA*/null;
 const $ = s => document.querySelector(s), NS = 'http://www.w3.org/2000/svg';
 const usd = n => (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US');
 const mil = n => Math.abs(n) >= 1e6 ? (n < 0 ? '-' : '') + '$' + (Math.abs(n) / 1e6).toFixed(1) + ' million' : usd(Math.round(n / 1000) * 1000);
-const num = n => n.toLocaleString('en-US'), G = Object.fromEntries(D.groups.map(g => [g.key, g])), mark = { Trust: '✓', Question: '?', "Don't trust": '✕' };
+const num = n => n.toLocaleString('en-US'), G = Object.fromEntries(D.groups.map(g => [g.key, g])), mark = { Trust: '✓', Questionable: '?', "Don't trust": '✕' };
 const held = a => a[4] <= 0 ? 'None' : a[4] > a[3] * 2 ? 'Over 200%' : a[4] / a[3] < .01 ? 'Under 1%' : Math.round(100 * a[4] / a[3]) + '%';
 const B = D.bots || { n: 0, reported: 0, supported: 0, shares: 0, minTrades: 0, maxTrades: 0, impossible: 0, firstRank: '-' }, cnt = v => D.accounts.filter(a => G[a[7]].verdict === v).length;
 const day = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -235,8 +238,6 @@ document.querySelectorAll('.seg button').forEach(b => { const f = b.dataset.f; b
 
 const cell = (tr, t, c) => { const td = document.createElement('td'); if (t instanceof Node) td.append(t); else td.textContent = t; if (c) td.className = c; tr.append(td); return td; };
 const verdict = v => { const s = document.createElement('span'); s.className = 'v'; s.textContent = mark[v] + ' ' + v.replace("'", '’'); return s; };
-D.groups.forEach(g => { const tr = document.createElement('tr'); cell(tr, verdict(g.verdict)); cell(tr, g.reason); [g.n, usd(g.reported), usd(g.supported)].forEach(x => cell(tr, x, 'r')); $('#groups tbody').append(tr); });
-{ const tr = document.createElement('tr'); cell(tr, 'All accounts').colSpan = 2; [200, usd(D.reported), usd(D.supported)].forEach(x => cell(tr, x, 'r')); $('#groups tfoot').append(tr); }
 const rows = D.accounts.map(a => { const tr = document.createElement('tr'), l = document.createElement('a'); l.href = 'https://polymarket.com/profile/' + a[2]; l.target = '_blank'; l.rel = 'noopener nofollow'; l.textContent = a[1];
   cell(tr, a[0]); cell(tr, l); const t = cell(tr, verdict(G[a[7]].verdict)), w = document.createElement('small'); w.textContent = G[a[7]].reason; t.append(w);
   cell(tr, usd(a[3]), 'r'); cell(tr, usd(a[4]), 'r'); cell(tr, held(a), 'r'); cell(tr, num(a[5]), 'r'); cell(tr, a[6]); $('#all tbody').append(tr); return tr; });
@@ -249,12 +250,24 @@ $('#bars').setAttribute('aria-label', `The bot-like accounts reported ${mil(B.re
 $('#botpay').textContent = B.impossible === B.n
   ? `A winning share pays out $1 at most. So these accounts could not have earned ${mil(B.reported)} from about ${(B.shares / 1e6).toFixed(1)} million shares. The reported number isn’t just high, it isn’t possible from those trades.`
   : `A winning share pays out $1 at most. ${B.impossible} of these ${B.n} accounts were credited with more profit than all of their shares could pay out.`;
-{ const H = D.history, cols = [['Date read', h => day(h.date)], ['Profit reported', h => mil(h.reported)], ['Profit proven from the data', h => h.supported < 0 ? 'A loss' : mil(h.supported)], ['% proven', h => h.supported <= 0 ? '0%' : Math.round(100 * h.supported / h.reported) + '%'], ['Trust', h => h.trust], ['Don’t trust', h => h.dont], ['Bot-like accounts', h => h.bots]];
-  const hr = document.createElement('tr'); cols.forEach(([t], i) => { const th = document.createElement('th'); th.textContent = t; if (i) th.className = 'r'; hr.append(th); }); $('#hist thead').append(hr);
-  H.slice().reverse().forEach(h => { const tr = document.createElement('tr'); cols.forEach(([, f], i) => cell(tr, f(h), i ? 'r' : '')); $('#hist tbody').append(tr); });
-  $('#histnote').textContent = H.length === 1
-    ? `This is the first saved month. Each refresh on the 1st adds a row, so the next two months will show whether the numbers are getting more or less trustworthy. The first snapshot covers mid-November to mid-December, so its window is a little different from the months after it.`
-    : `The latest month compared with up to two before it. Each refresh on the 1st adds a row.`; }
+function renderGroups() {
+  const gs = D.groups.filter(g => filter === 'all' || g.verdict === filter), tb = $('#groups tbody'), tf = $('#groups tfoot'); tb.textContent = ''; tf.textContent = '';
+  gs.forEach(g => { const tr = document.createElement('tr'); cell(tr, verdict(g.verdict)); cell(tr, g.reason); [g.n, usd(g.reported), usd(g.supported)].forEach(x => cell(tr, x, 'r')); tb.append(tr); });
+  if (gs.length > 1) { const tr = document.createElement('tr'), t = k => gs.reduce((s, g) => s + g[k], 0); cell(tr, filter === 'all' ? 'All accounts' : 'Total').colSpan = 2; [t('n'), usd(t('reported')), usd(t('supported'))].forEach(x => cell(tr, x, 'r')); tf.append(tr); }
+  const n = gs.reduce((s, g) => s + g.n, 0);
+  $('#whyTitle').textContent = { all: 'Why the numbers don’t match', Trust: 'Why these numbers can be trusted', Questionable: 'Why these numbers are questionable', "Don't trust": 'Why these numbers can’t be trusted' }[filter];
+  $('#whyNote').textContent = { all: `${200 - G.ok.n} of the 200 monthly numbers did not match the account’s own history.`, Trust: `These ${n} numbers matched the account’s own history within 25%.`, Questionable: `These ${n} numbers neither clearly pass nor clearly fail. Most are only partly supported by the account’s history, and a few show more profit in the records than the leaderboard reported.`, "Don't trust": `These ${n} numbers fell far short of the account’s own history, for ${gs.length} different reasons.` }[filter];
+}
+function renderHistory() {
+  const H = D.history, k = filter, showBots = k === 'all' || k === "Don't trust";
+  const cols = [['Date read', h => day(h.date)], ['Accounts', h => h.by[k].n], ['Profit reported', h => mil(h.by[k].reported)], ['Profit proven from the data', h => h.by[k].supported < 0 ? 'A loss' : mil(h.by[k].supported)], ['% proven', h => h.by[k].supported <= 0 ? '0%' : Math.round(100 * h.by[k].supported / h.by[k].reported) + '%']];
+  if (showBots) cols.push(['Bot-like accounts', h => h.by[k].bots]);
+  const th = $('#hist thead'), tb = $('#hist tbody'); th.textContent = ''; tb.textContent = '';
+  const hr = document.createElement('tr'); cols.forEach(([t], i) => { const e = document.createElement('th'); e.textContent = t; if (i) e.className = 'r'; hr.append(e); }); th.append(hr);
+  H.slice().reverse().forEach(h => { const tr = document.createElement('tr'); cols.forEach(([, f], i) => cell(tr, f(h), i ? 'r' : '')); tb.append(tr); });
+  const who = { all: 'all 200 accounts', Trust: 'only the numbers you can trust', Questionable: 'only the questionable numbers', "Don't trust": 'only the numbers you can’t trust' }[k];
+  $('#histnote').textContent = (H.length === 1 ? `This is the first saved month, showing ${who}. Each refresh on the 1st adds a row, so the next two months will show whether the numbers are getting more or less trustworthy. The first snapshot covers mid-November to mid-December, so its window is a little different from the months after it.` : `The latest month compared with up to two before it, showing ${who}. Each refresh on the 1st adds a row.`);
+}
 
 let filter = 'all';
 const shows = a => filter === 'all' || G[a[7]].verdict === filter;
@@ -268,8 +281,11 @@ function update() {
     requestAnimationFrame(() => i.style.width = 100 * v / D.reported + '%'); });
   c.setAttribute('aria-label', `${sel.length} accounts reported ${mil(rep)}. ${sup < 0 ? 'Their records show a small loss.' : 'Their records support ' + mil(sup) + '.'}`);
   const q = G.partial.n + G.over.n;
-  $('#foot').textContent = (filter === 'all' ? `All includes ${q} accounts whose numbers we would question: partly supported, or higher in the records than reported. ` : '') + 'Bars share one scale, the full $' + (D.reported / 1e6).toFixed(1) + ' million reported.';
+  $('#foot').textContent = (filter === 'all' ? `All includes the ${q} accounts on the Questionable tab, so Trust, Questionable and Don’t trust add up to 200. ` : '') + 'Bars share one scale, the full $' + (D.reported / 1e6).toFixed(1) + ' million reported.';
   rows.forEach((tr, i) => tr.hidden = !shows(D.accounts[i]));
+  document.body.dataset.f = filter; renderGroups(); renderHistory();
+  $('#panelTitle').textContent = { all: 'Which numbers can you trust?', Trust: 'The numbers you can trust', Questionable: 'The questionable numbers', "Don't trust": 'The numbers you can’t trust' }[filter];
+  $('#accTitle').textContent = { all: 'Every account in this month’s ranking', Trust: 'Accounts whose numbers you can trust', Questionable: 'Accounts whose numbers are questionable', "Don't trust": 'Accounts whose numbers you can’t trust' }[filter];
   $('#count').textContent = `Showing ${sel.length} of 200 accounts, ranked by reported profit`;
 }
 document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { filter = b.dataset.f; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x.dataset.f === filter)); update(); }));
